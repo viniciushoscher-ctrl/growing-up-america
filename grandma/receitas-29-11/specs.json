@@ -1,0 +1,120 @@
+[
+{
+"id": "grandma81",
+"ruth": "grandma60",
+"food": "stew",
+"text": [
+"WHY SO",
+"TOUGH?"
+],
+"mark": "x"
+},
+{
+"id": "grandma89",
+"ruth": "grandma63",
+"food": "bean",
+"text": [
+"WHY",
+"WATERY?"
+],
+"mark": "x",
+"fit": 1.0
+},
+{
+"id": "grandma88",
+"ruth": "grandma69",
+"food": "molasses2",
+"text": [
+"WHY SO",
+"HARD?"
+],
+"mark": "x",
+"fit": 1.0
+},
+{
+"id": "grandma95",
+"ruth": "grandma65",
+"food": "shepherd",
+"text": [
+"NEVER",
+"SOUPY"
+],
+"mark": "v",
+"fit": 1.0
+},
+{
+"id": "grandma113",
+"ruth": "grandma62",
+"food": "spritz",
+"text": [
+"WON'T",
+"STICK?"
+],
+"mark": "x",
+"fit": 1.0
+},
+{
+"id": "grandma108",
+"ruth": "grandma66",
+"food": "goulash",
+"text": [
+"NEVER",
+"WATERY"
+],
+"mark": "v"
+},
+{
+"id": "grandma80",
+"ruth": "grandma64",
+"food": "cranberry",
+"text": [
+"WHY",
+"BITTER?"
+],
+"mark": "x",
+"fit": 1.0
+},
+{
+"id": "grandma114",
+"ruth": "grandma67",
+"food": "biscuits",
+"text": [
+"WHY",
+"GLUEY?"
+],
+"mark": "x"
+},
+{
+"id": "grandma101",
+"ruth": "grandma65",
+"food": "rolls",
+"text": [
+"NEVER",
+"HARD"
+],
+"mark": "v",
+"fit": 1.0
+},
+{
+"id": "grandma107",
+"ruth": "grandma69",
+"food": "dressing",
+"text": [
+"WHY",
+"MUSHY?"
+],
+"mark": "x",
+"fit": 1.0
+},
+{
+"id": "grandma100",
+"ruth": "grandma66",
+"food": "casserole",
+"text": [
+"NEVER",
+"SOGGY"
+],
+"mark": "v",
+"fit": 1.0
+}
+]
