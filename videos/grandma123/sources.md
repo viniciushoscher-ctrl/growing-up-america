@@ -1,0 +1,3 @@
+- Grandma Ruth is a narrated character built from real memories and records of the era.
+- American chicken and dumplings has regional styles: rolled, flat 'slick' dumplings in much of the South and dropped, fluffy dumplings in the Midwest and Pennsylvania.
+- Recipe as written by Grandma Ruth: 4 lb chicken simmered 1 hour; roux of 4 tbsp butter and 1/3 cup flour with carrots, celery, onion and ~8 cups broth, 1/2 cup milk; dumplings of 2 cups flour, 1 tbsp baking powder, 1 tsp salt, 4 tbsp butter, 3/4 cup milk, covered 15 minutes at a gentle simmer.

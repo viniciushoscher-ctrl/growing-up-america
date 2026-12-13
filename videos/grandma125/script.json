@@ -1,0 +1,157 @@
+{
+ "id": "grandma125",
+ "angle": "everyday recipe",
+ "length_scale": 1.45,
+ "title": "New Year's Black-Eyed Peas EVERYONE Makes WRONG (Why They're BLAND)",
+ "scenes": [
+  {
+   "text": "Sweetheart, on New Year's Day, millions of American families eat a bowl of black-eyed peas for good luck. And most of those bowls are bland, gray and mushy, with peas split open and falling apart, and no flavor at all except salt. No wonder people eat one spoonful for luck and push the rest away. And it's always the same five mistakes.",
+   "query": "bowl of black-eyed peas new year",
+   "caption": "BLAND AND MUSHY",
+   "cuts": 8,
+   "moves": true,
+   "chapter": "Intro"
+  },
+  {
+   "text": "So tonight I'm giving you the New Year's black-eyed peas my mother made on Elm Street, step by step. And stay with me, because the last secret is a little splash of something she added right at the end, and it's why people who said they hated black-eyed peas went back for a second bowl.",
+   "query": "pot of beans simmering on stove",
+   "caption": "A LITTLE SPLASH",
+   "cuts": 8,
+   "moves": true
+  },
+  {
+   "text": "The tradition comes from the South, honey, and it's very old. Black-eyed peas came to America with enslaved West Africans, and they became a food of the Southern poor, black and white. The story goes that during the Civil War, the armies took everything from the farms, but left the peas, because they thought they were only animal feed. And those peas kept whole families alive through the winter.",
+   "query": "southern farm field 19th century photograph",
+   "caption": "THEY LEFT THE PEAS",
+   "cuts": 5,
+   "chapter": "Why we eat them",
+   "moves": true
+  },
+  {
+   "text": "So the peas came to mean luck, and the luck got bigger every year. Eat them on New Year's Day, and you'll have luck all year. Serve them with greens, collards or cabbage, which look like folded dollar bills, and you'll have money. And cornbread, which looks like gold. My mother was from Ohio, honey, not the South. In a minute I'll tell you how a Yankee grandmother ended up making them every year.",
+   "query": "black-eyed peas collard greens and cornbread",
+   "caption": "PEAS, GREENS AND GOLD",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "In nineteen fifty-one, a family from Tennessee moved in across the street from us on Elm Street. The Pruitts. Mr. Pruitt worked at the plant with my father. And on New Year's Day, Mrs. Pruitt brought over a pot of black-eyed peas and a pan of cornbread, and told my mother that if we didn't eat them, she couldn't be responsible for what happened to us that year. My mother ate two bowls.",
+   "query": "neighbor bringing food dish 1950s",
+   "caption": "THE PRUITTS",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Here's what you need. One pound of dried black-eyed peas. A smoked ham hock, or the ham bone you saved from Christmas dinner, or four slices of thick bacon. One onion, one green bell pepper, two ribs of celery, all chopped. Three cloves of garlic. A bay leaf. A half teaspoon of red pepper flakes. Six cups of chicken broth or water. Salt and black pepper.",
+   "query": "dried black-eyed peas and ham hock",
+   "caption": "SAVE THE HAM BONE",
+   "cuts": 4,
+   "chapter": "What you need",
+   "moves": true
+  },
+  {
+   "text": "And one more thing. A little bottle of hot pepper vinegar, or plain apple cider vinegar. Don't forget it, honey. That's the splash. Mrs. Pruitt brought her own little bottle with peppers floating in it, and set it on our table like it was the guest of honor. In the South, every table had one. Later I'll tell you exactly how to use it.",
+   "query": "bottle of pepper vinegar on table",
+   "caption": "THE GUEST OF HONOR",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Mistake number one is using canned peas for the whole thing. They're already cooked soft, so by the time they take on any flavor, they're mush. Dried peas are cheaper and they hold their shape. Rinse them in a colander and pick through them for little stones and shriveled ones. My mother spread them on a dish towel, and that was my job. I found a stone every year, honey. Every single year.",
+   "query": "sorting dried beans on dish towel",
+   "caption": "PICK OUT THE STONES",
+   "cuts": 4,
+   "chapter": "Bean mistakes",
+   "moves": true
+  },
+  {
+   "text": "If Grandma's recipe is helping you, tap the like button for me, sweetheart. It helps more people find these videos. Here's the good news about black-eyed peas. Unlike most dried beans, you don't have to soak them overnight. They're small and tender. If you want, soak them in cold water for an hour while you chop, and they'll cook a little more evenly. But skipping the soak is fine, honey.",
+   "query": "dried peas soaking in bowl of water",
+   "caption": "NO OVERNIGHT SOAK",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Mistake number two is no flavor base. People dump the peas in water with salt and boil them. That's where the gray, bland taste comes from. In your pot, cook the bacon, or warm a little oil if you're using a ham hock, then cook the onion, pepper and celery for eight minutes until soft and sweet. Then the garlic and red pepper flakes for one minute. That's where the flavor starts.",
+   "query": "onion celery pepper cooking in pot",
+   "caption": "BUILD THE FLAVOR",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Now add the peas, the ham hock or ham bone, the bay leaf and the broth. Mistake number three is boiling them hard. A hard boil cracks the skins and the peas burst into mush. Bring it just to a boil, then turn it right down to a gentle simmer, with the lid tilted a little. Forty-five minutes to an hour, until they're tender but still whole.",
+   "query": "black-eyed peas simmering gently",
+   "caption": "A GENTLE SIMMER",
+   "cuts": 4,
+   "chapter": "Cooking mistakes",
+   "moves": true
+  },
+  {
+   "text": "Mistake number four is salting too early. If you salt the peas at the start, with salty ham in the pot, you can't take it back, and by the end it's too salty. The ham gives off salt as it cooks. Taste it only after the peas are tender, and add salt then. Pull the meat off the ham hock, chop it, and put it back in the pot. Throw away the bone and the bay leaf.",
+   "query": "pulling meat from ham hock",
+   "caption": "SALT AT THE END",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "So far, use dried peas, build the flavor first, a gentle simmer, and salt only at the end. Now, if your peas are too soupy, mash a big spoonful against the side of the pot and stir it in. That thickens it naturally. And now mistake number five, the one Mrs. Pruitt taught my mother. Stay with me, because this is the secret.",
+   "query": "mashing beans against side of pot",
+   "caption": "TOO SOUPY?",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Mistake number five is forgetting the acid, honey. Beans and ham are rich and heavy, and without something sharp, they taste flat and muddy, no matter how much salt you use. Right before serving, stir in one tablespoon of hot pepper vinegar or apple cider vinegar. One tablespoon. It wakes the whole pot up. It tastes brighter and meatier at the same time, and nobody can tell there's vinegar in it.",
+   "query": "spoon of vinegar over pot of beans",
+   "caption": "WAKE IT UP",
+   "cuts": 4,
+   "chapter": "The secret",
+   "moves": true
+  },
+  {
+   "text": "Mrs. Pruitt taught my mother one more thing. Put a shiny dime in the pot before you serve it. Whoever finds the dime in their bowl gets the most luck of the whole year. Wash it well, honey, and tell everyone before they eat, so nobody swallows it. My father found the dime in nineteen fifty-four, and that spring he got his promotion to foreman. Nobody in our house ever doubted the peas again.",
+   "query": "silver dime on wooden table",
+   "caption": "THE LUCKY DIME",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "If you're short on time, sweetheart, here's the quick way for a busy New Year's morning. Use two cans of black-eyed peas, rinsed, but build the same flavor base first with the bacon, onion, pepper and celery, and add chopped leftover ham. Then simmer only fifteen minutes, gently, so they don't fall apart. Don't forget the vinegar. It's not quite my mother's, honey, but the luck counts the same.",
+   "query": "canned black-eyed peas rinsed in colander",
+   "caption": "THE QUICK WAY",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "They keep five days in the refrigerator, and they freeze beautifully for three months. And they get better every day, honey, because the peas soak up the ham. My mother always made a double pot and froze half. In February, when the money was thin and the snow was deep, she'd pull out that container and say, look here, a little more luck. And she always found the dime again, somehow.",
+   "query": "containers of soup in freezer",
+   "caption": "A LITTLE MORE LUCK",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Serve it in bowls over a spoonful of white rice, with the vinegar bottle on the table, a pan of cornbread, and a pot of greens or cabbage. In the South, peas over rice is called Hoppin' John, and the leftovers the next day, with more greens mixed in, are Skippin' Jenny. That's how you stretch your luck, honey, the Pruitts used to say.",
+   "query": "hoppin john with rice and cornbread",
+   "caption": "HOPPIN' JOHN",
+   "cuts": 4,
+   "chapter": "New Year's Day",
+   "moves": true
+  },
+  {
+   "text": "Harold never believed in luck. Every New Year's he'd say, Ruthie, it's just beans. And every New Year's, he ate a bowl anyway, just in case. In nineteen seventy-nine, he got the dime. And that year he won a turkey at the church raffle. A turkey, honey. He talked about that turkey for twenty years. He never said it was just beans again.",
+   "query": "1970s church raffle prize turkey",
+   "caption": "JUST IN CASE",
+   "cuts": 4,
+   "moves": true
+  },
+  {
+   "text": "Make them for New Year's, sweetheart, and don't forget the vinegar and the dime. Tell me in the comments, what does your family eat on New Year's Day for luck? There are more of my everyday recipes in the playlist right there on your screen. Happy New Year, honey. Good night.",
+   "query": "new year's day family dinner table",
+   "caption": "HAPPY NEW YEAR",
+   "cuts": 4,
+   "chapter": "Grandma's kitchen",
+   "moves": true
+  }
+ ],
+ "voice": "en_US-lessac-high"
+}

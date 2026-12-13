@@ -1,0 +1,4 @@
+- Grandma Ruth is a narrated character built from real memories and records of the era.
+- Curing and smoking hogs slaughtered in late fall for Christmas was a common rural American tradition before refrigeration.
+- USDA: reheat fully cooked, vacuum-packed hams to 140F at 325F (about 15-18 min per pound for whole bone-in hams).
+- Recipe as written by Grandma Ruth: 8-10 lb fully cooked bone-in ham, cut side down, 1 can pineapple juice in the pan, covered, 325F ~15 min/lb; glaze of 1 cup brown sugar, 2 tbsp mustard, 2 tbsp honey, 1/4 tsp cloves, 3 tbsp pan juice, brushed on in 3 coats in the last 30 min at 400F; rest 20 min.
