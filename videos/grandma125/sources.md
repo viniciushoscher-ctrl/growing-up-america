@@ -1,0 +1,4 @@
+- Grandma Ruth is a narrated character built from real memories and records of the era.
+- Black-eyed peas came to the Americas from West Africa through the slave trade; eating them on New Year's Day for luck is a Southern US tradition. The Civil War story (Union troops leaving the peas as animal feed) is a popular legend, told here as such.
+- Hoppin' John (peas and rice) is a Lowcountry dish; 'Skippin' Jenny' is the name for its leftovers.
+- Recipe as written by Grandma Ruth: 1 lb dried black-eyed peas, ham hock or ham bone, onion, green pepper, celery, garlic, bay leaf, 1/2 tsp red pepper flakes, 6 cups broth; gentle simmer 45-60 min, salt at the end, 1 tbsp pepper vinegar or cider vinegar before serving.

@@ -1,0 +1,4 @@
+- Grandma Ruth is a narrated character built from real memories and records of the era.
+- Peanut butter blossoms were created by Freda Smith of Gibsonburg, Ohio, and entered in the 1957 Pillsbury Bake-Off as 'Black-Eyed Susans'; they did not win the top prize.
+- Google reported peanut butter blossoms as the top-trending Christmas cookie in the US in December 2025 (Axios, Dec 18, 2025).
+- Recipe as written by Grandma Ruth: 1/2 cup butter, 1/2 cup creamy peanut butter, 1/2 cup sugar, 1/2 cup brown sugar, 1 egg, 2 tbsp milk, 1 tsp vanilla, 1 3/4 cups flour, 1 tsp soda, 1/2 tsp salt; chill 1 hour, roll in sugar, 375F 8-10 min, wait 2 min before pressing in the kisses, then chill 10 min.

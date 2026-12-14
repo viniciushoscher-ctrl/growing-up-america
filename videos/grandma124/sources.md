@@ -1,0 +1,3 @@
+- Grandma Ruth is a narrated character built from real memories and records of the era.
+- Chuck (shoulder) roast is a collagen-rich cut; its connective tissue converts to gelatin with long, moist, low-temperature cooking, which is why braised chuck becomes fork-tender.
+- Recipe as written by Grandma Ruth: 3-4 lb chuck roast seared, onion, garlic, 2 tbsp tomato paste, 1 cup red wine or broth, 2 cups beef broth halfway up, Worcestershire, bay, thyme; covered at 300F 3-3.5 hours, carrots and potatoes for the last 1.5 hours.

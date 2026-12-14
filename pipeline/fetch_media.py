@@ -7,7 +7,7 @@ from PIL import Image, ImageStat
 
 API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {"User-Agent": "growing-up-america-channel/1.0 (github.com/viniciushoscher-ctrl/growing-up-america)"}
-_cache = {}
+_cache, _down = {}, [False]
 
 
 def api_pages(params):
@@ -15,8 +15,8 @@ def api_pages(params):
     key = json.dumps(params, sort_keys=True)
     if key in _cache:
         return _cache[key]
-    for attempt in range(8):
-        time.sleep(1.5)
+    for attempt in range(6):
+        time.sleep(float(os.environ.get("COMMONS_GAP", "1.5")))
         r = requests.get(API, params=params, headers=HEADERS, timeout=60)
         if r.status_code == 200:
             try:
@@ -25,7 +25,7 @@ def api_pages(params):
                 return pages
             except ValueError:
                 pass
-        time.sleep(5 * (attempt + 1))
+        time.sleep((60 if r.status_code == 429 else 5) * (attempt + 1))
     raise SystemExit(f"Commons API kept failing for {params['gsrsearch']}")
 
 
@@ -46,12 +46,16 @@ def taken_year(meta):
 
 def pick(query, used, old=False):
     """old=True: only photos dated before 1990, so a 1950s scene does not get today's Disneyland."""
+    if os.environ.get("NO_COMMONS"): return None  # Commons/Openverse rate-limited from this IP: films only
     params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 30,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920,
     }
-    pages = api_pages(params)
+    try:
+        pages = api_pages(params)
+    except SystemExit:  # Commons rate-limits shared IPs (13/12/2026): fall back to Openverse (CC photos, mostly Flickr)
+        return openverse_pick(query, used)
     cands = []
     for p in sorted(pages.values(), key=lambda x: x.get("index", 0)):
         info = (p.get("imageinfo") or [{}])[0]
@@ -74,6 +78,46 @@ def pick(query, used, old=False):
     for c in cands:  # score small thumbnails, download the full one only for the winner
         try:
             r = requests.get(c["url"].replace("/1920px-", "/330px-"), headers=HEADERS, timeout=30); r.raise_for_status()
+            imgs.append(Image.open(io.BytesIO(r.content)).convert("RGB"))
+        except Exception:
+            imgs.append(Image.new("RGB", (330, 186)))
+    scores = fit(imgs, query)
+    best = max(range(len(cands)), key=lambda i: scores[i])
+    return cands[best] | {"fit": scores[best]}
+
+
+OV = "https://api.openverse.org/v1/images/"
+_ov_cache = {}
+
+
+def openverse_pick(query, used):
+    """CC/PD photo from Openverse when Commons is unavailable: landscape, 1000px or wider, commercial use allowed."""
+    if query not in _ov_cache:
+        res = []
+        for attempt in range(4):
+            time.sleep(8)
+            try:
+                r = requests.get(OV, params={"q": query, "license_type": "commercial", "page_size": 20,
+                                             "aspect_ratio": "wide", "size": "large"}, headers=HEADERS, timeout=60)
+                if r.status_code == 200: res = r.json().get("results", []); break
+            except (requests.RequestException, ValueError):
+                pass
+            time.sleep(60 * (attempt + 1))
+        _ov_cache[query] = res
+    cands = []
+    for x in _ov_cache[query]:
+        t = "ov:" + x["id"]
+        if t in used or (x.get("width") or 0) < 1000 or (x.get("width") or 0) < (x.get("height") or 0) * 1.3: continue
+        lic = ("CC " + x["license"].upper() + " " + (x.get("license_version") or "")).strip()
+        if x["license"] in ("cc0", "pdm"): lic = "Public domain" if x["license"] == "pdm" else "CC0"
+        cands.append({"title": t, "url": x["url"], "page": x.get("foreign_landing_url") or x["url"],
+                      "license": lic, "artist": x.get("creator") or "unknown"})
+        if len(cands) >= (6 if CLIP else 1): break
+    if not cands or not CLIP: return cands[0] if cands else None
+    imgs = []
+    for c in cands:
+        try:
+            r = requests.get(c["url"], headers=HEADERS, timeout=30); r.raise_for_status()
             imgs.append(Image.open(io.BytesIO(r.content)).convert("RGB"))
         except Exception:
             imgs.append(Image.new("RGB", (330, 186)))
@@ -270,6 +314,9 @@ def main(video):
                     if fm and (DRY or save_frame(fm, f)):
                         break
                     fm = None
+            if m is None and not fm and os.environ.get("GENERIC_FILM"):  # nothing for this query: a generic film frame
+                fm = pick_film(os.environ["GENERIC_FILM"])
+                if fm and not (DRY or save_frame(fm, f)): fm = None
             if m is None and fm:
                 if DRY: print("SCENE", i, k, "|", s["query"], "| FILM", fm["title"]); last = last or True; continue
                 last = f; own.append(f); credits.append({k2: v for k2, v in fm.items() if k2 not in ("src", "t")} | {"scene": i, "cut": k})
