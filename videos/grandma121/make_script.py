@@ -68,7 +68,7 @@ sc("""Make them this week, sweetheart, and remember. Two minutes on the stove, t
    "christmas cookie plate by the fireplace", "MERRY CHRISTMAS")
 
 for s in S:
-    s["cuts"], s["moves"] = 4, True
+    s["cuts"], s["moves"] = 2, True
 
 save("grandma121", "Peanut Butter Blossoms EVERYONE's Grandma Made (Why Yours Go FLAT)",
      ["Grandma Ruth is a narrated character built from real memories and records of the era.",

@@ -59,7 +59,7 @@ sc("""Make it this Sunday, sweetheart, and don't lift that lid. Tell me in the c
    "warm kitchen on a snowy night", "FLAT OR FLUFFY?")
 
 for s in S:
-    s["cuts"], s["moves"] = 4, True
+    s["cuts"], s["moves"] = 2, True
 
 save("grandma123", "Chicken and Dumplings EVERYONE's Grandma Made (Why Yours Are GUMMY)",
      ["Grandma Ruth is a narrated character built from real memories and records of the era.",

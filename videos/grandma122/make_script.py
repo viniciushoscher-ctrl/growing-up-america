@@ -62,7 +62,7 @@ sc("""Make it this Christmas, honey, and use the pineapple juice. Tell me in the
    "christmas ham dinner by the tree", "MERRY CHRISTMAS")
 
 for s in S:
-    s["cuts"], s["moves"] = 4, True
+    s["cuts"], s["moves"] = 2, True
 
 save("grandma122", "Christmas Ham EVERYONE's Grandma Made (Why Yours Comes Out DRY)",
      ["Grandma Ruth is a narrated character built from real memories and records of the era.",

@@ -60,7 +60,7 @@ sc("""Make them for New Year's, sweetheart, and don't forget the vinegar and the
    "new year's day family dinner table", "HAPPY NEW YEAR")
 
 for s in S:
-    s["cuts"], s["moves"] = 4, True
+    s["cuts"], s["moves"] = 2, True
 
 save("grandma125", "New Year's Black-Eyed Peas EVERYONE Makes WRONG (Why They're BLAND)",
      ["Grandma Ruth is a narrated character built from real memories and records of the era.",

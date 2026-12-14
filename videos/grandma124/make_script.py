@@ -62,7 +62,7 @@ sc("""Make it this Sunday, sweetheart, and if it's tough, give it more time. Tel
    "sunday dinner table with pot roast", "SUNDAY DINNER")
 
 for s in S:
-    s["cuts"], s["moves"] = 4, True
+    s["cuts"], s["moves"] = 2, True
 
 save("grandma124", "Pot Roast EVERYONE's Grandma Made (Why Yours Comes Out STRINGY)",
      ["Grandma Ruth is a narrated character built from real memories and records of the era.",
